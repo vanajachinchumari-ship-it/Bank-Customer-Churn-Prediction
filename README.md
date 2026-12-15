@@ -64,3 +64,10 @@ The Random Forest model achieved **86.5% accuracy** and was selected as the fina
 
 1. Open `project 1.ipynb` in Jupyter Notebook or VS Code.
 2. Run the cells top to bottom — the notebook covers data cleaning, EDA, model training, evaluation and feature importance.
+
+## Portfolio
+
+This is one of two featured projects on my GitHub profile, alongside Telco Customer Churn Analysis: https://github.com/vanajachinchumari-ship-it
+
+- **Author:** Chinchumari Vanaja — B.Tech (Computer Science), aspiring Data Analyst, based in Hyderabad, Telangana
+- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja
