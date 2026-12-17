@@ -1,6 +1,12 @@
 # Bank Customer Churn Prediction
 
+**Aspiring Data Analyst portfolio project | Python, pandas, scikit-learn**
+
 Machine Learning project that predicts whether a bank customer is likely to leave the bank (churn), using Random Forest — **86.5% accuracy**.
+
+- **Author:** Chinchumari Vanaja — B.Tech (Computer Science), aspiring Data Analyst, based in Hyderabad, Telangana
+- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja
+- **GitHub:** https://github.com/vanajachinchumari-ship-it
 
 ## Project Overview
 
