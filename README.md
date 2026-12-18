@@ -5,7 +5,7 @@
 Machine Learning project that predicts whether a bank customer is likely to leave the bank (churn), using Random Forest — **86.5% accuracy**.
 
 - **Author:** Chinchumari Vanaja — B.Tech (Computer Science), aspiring Data Analyst, based in Hyderabad, Telangana
-- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja
+- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
 - **GitHub:** https://github.com/vanajachinchumari-ship-it
 
 ## Project Overview
@@ -76,4 +76,4 @@ The Random Forest model achieved **86.5% accuracy** and was selected as the fina
 This is one of two featured projects on my GitHub profile, alongside Telco Customer Churn Analysis: https://github.com/vanajachinchumari-ship-it
 
 - **Author:** Chinchumari Vanaja — B.Tech (Computer Science), aspiring Data Analyst, based in Hyderabad, Telangana
-- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja
+- **LinkedIn:** https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
